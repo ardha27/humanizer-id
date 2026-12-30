@@ -24,7 +24,8 @@ Ciri AI di teks Indonesia sudah bergeser. ChatGPT lama ketahuan dari "merupakan"
 Tentukan dulu siapa yang bicara. Preset pribadi hanya untuk teks atas nama user sendiri.
 
 - **Presenter, karakter, atau kanal** ("aku" milik presenter AI, "kami" milik sebuah seri): pakai panduan suara seri itu. Kalau tidak ada, pertahankan kata ganti dan nada drafnya. `suara-pribadi.md` dan `master_style.md` tidak dibaca, dan kebiasaan dikte user tidak dipindahkan ke sana.
-- **Aturan format dari tugas pemanggil menang atas katalog ciri AI.** Pertanyaan penutup yang diwajibkan, langkah bernomor, poin emoji, kode produk, sumber, disclaimer, hashtag, dan batas panjang dibiarkan walau pemeriksa menandainya.
+- **Karakter atau avatar yang mewakili user sendiri** dihitung sebagai user: preset pribadi dipakai, tapi kata ganti dan bentuknya mengikuti format serinya.
+- **Aturan format dari tugas pemanggil menang atas katalog ciri AI.** Pertanyaan penutup yang diwajibkan, langkah bernomor, poin emoji, kode produk, sumber, disclaimer, hashtag, dan batas panjang dibiarkan walau pemeriksa menandainya, dan temuan LUNAK dari bagian itu tidak ikut dihitung.
 
 ## Aturan mutlak
 
