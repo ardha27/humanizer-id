@@ -33,6 +33,8 @@ Termasuk "bukan cuma X", "bukan soal X, ini soal Y", dan "lebih dari sekadar X".
 >
 > **Sesudah:** Pembeli jadi nggak percaya lagi.
 
+Pengecualian: meluruskan fakta. "Penyerbunya bukan tentara Belanda, tapi pasukan Bugis" memberi tahu sesuatu yang memang sering salah dikira. Biarkan.
+
 ### A6. Pembuka pancingan
 "Pernah nggak sih ...", "Siapa sih yang ...", "Bayangkan ...", "Banyak orang ...", "Di era ...". Mulai dari kalimat kedua, biasanya itu isinya.
 

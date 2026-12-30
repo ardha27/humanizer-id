@@ -53,7 +53,13 @@ def periksa(teks, mode="obrolan"):
     m = re.search(r"[—–]| -- ", t)
     if m: tambah("dash", "KERAS", "tanda pisah panjang; ganti titik atau koma", m)
     m = KONTRAS.search(t)
-    if m: tambah("kontras", "KERAS", "pola 'bukan X tapi Y'; tulis langsung Y-nya", m)
+    if m:
+        # "bukan tentara Belanda, tapi pasukan Bugis" meluruskan fakta: ada nama atau angka di dalamnya
+        s = t[m.start():m.end() + re.match(r"[^.!?\n]*", t[m.end():]).end()]
+        if not re.search(r"\b(?:cuma|hanya|sekadar|sekedar|melulu|soal|tentang)\b", m.group(), I) and re.search(r"\d|\s[A-Z][a-z]", s):
+            tambah("kontras", "LUNAK", "'bukan X tapi Y' dengan nama atau angka; biarkan kalau meluruskan fakta", m)
+        else:
+            tambah("kontras", "KERAS", "pola 'bukan X tapi Y'; tulis langsung Y-nya", m)
     m = KLISE_BUKA.search(t)
     if m: tambah("pembuka", "KERAS", "pembuka klise; mulai dari isinya", m)
     for m in list(KLISE.finditer(t))[:3]:

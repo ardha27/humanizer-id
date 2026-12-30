@@ -3,7 +3,7 @@ name: humanizer-id
 description: "Menyunting teks bahasa Indonesia supaya terbaca seperti ditulis orang: caption, balasan komentar, post X/Threads, naskah voice-over, DM, deskripsi, email. Membuang ciri tulisan AI, bahasa kaku, dan gaul yang dipaksakan tanpa mengubah fakta. Ambangnya diukur dari 40 ribu komentar Reddit Indonesia sebelum ChatGPT, 17 ribu caption TikTok, dan sampel tulisan model AI 2026. Pakai saat user minta humanize, naturalkan, biar nggak kaku, biar nggak kayak AI, jangan AI slop, terlalu gaul, atau cek apakah draf Indonesia masih terdengar AI, dan sebagai langkah terakhir setiap teks Indonesia yang akan dibaca orang. Untuk teks Inggris pakai skill humanizer."
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.0.1"
 ---
 
 # Humanizer ID
@@ -15,9 +15,16 @@ Ciri AI di teks Indonesia sudah bergeser. ChatGPT lama ketahuan dari "merupakan"
 ## Siapa yang menang kalau bertentangan
 
 1. Contoh tulisan atau dikte asli penulisnya.
-2. Preset suara: `references/suara-pribadi.md` kalau ada, kalau tidak `references/master_style.md`.
+2. Preset suara. Kalau teksnya atas nama user: `references/suara-pribadi.md` kalau ada, kalau tidak `references/master_style.md`. Kalau yang bicara orang lain, lihat "Suara siapa" di bawah.
 3. Katalog `references/ciri-ai.md`.
 4. Angka di `references/norma.md`. Ini batas wajar, bukan target. Kebanyakan orang di Reddit menulis "ga" dan "yg"; itu bukan alasan mengubah "nggak" milik penulis.
+
+## Suara siapa
+
+Tentukan dulu siapa yang bicara. Preset pribadi hanya untuk teks atas nama user sendiri.
+
+- **Presenter, karakter, atau kanal** ("aku" milik presenter AI, "kami" milik sebuah seri): pakai panduan suara seri itu. Kalau tidak ada, pertahankan kata ganti dan nada drafnya. `suara-pribadi.md` dan `master_style.md` tidak dibaca, dan kebiasaan dikte user tidak dipindahkan ke sana.
+- **Aturan format dari tugas pemanggil menang atas katalog ciri AI.** Pertanyaan penutup yang diwajibkan, langkah bernomor, poin emoji, kode produk, sumber, disclaimer, hashtag, dan batas panjang dibiarkan walau pemeriksa menandainya.
 
 ## Aturan mutlak
 
@@ -93,7 +100,7 @@ Di caption TikTok, tanda pisah panjang naik dari 0 dari 506 caption (2019-2022) 
 
 | Berkas | Kapan dibaca |
 |---|---|
-| `references/suara-pribadi.md` | Selalu, kalau ada |
-| `references/master_style.md` | Setiap naskah penjelasan atau narasi. Untuk teks lain, hanya kalau tidak ada preset pribadi |
+| `references/suara-pribadi.md` | Teks atas nama user, kalau berkasnya ada |
+| `references/master_style.md` | Naskah penjelasan atau narasi atas nama user. Untuk teks user yang lain, hanya kalau tidak ada preset pribadi |
 | `references/ciri-ai.md` | Teks lebih dari satu paragraf, atau pemeriksa menemukan dua temuan atau lebih |
 | `references/norma.md` | Saat ragu apakah sesuatu wajar |
