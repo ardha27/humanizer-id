@@ -2,7 +2,7 @@
 """Periksa teks Indonesia: ciri tulisan AI, gaul berlebihan, dan register yang campur.
 
   python cek_teks.py draf.txt                teks obrolan (caption, komentar, post, narasi)
-  python cek_teks.py draf.txt --vo           naskah suara: angka yang ditulis huruf tidak ditandai
+  python cek_teks.py draf.txt --vo           naskah suara: angka huruf boleh, tanda {kata|IPA} dan [tag] diabaikan
   python cek_teks.py draf.txt --resmi        teks resmi: ciri obrolan tidak diperiksa
   python cek_teks.py - < draf.txt            baca dari stdin
   python cek_teks.py draf.txt --json
@@ -37,9 +37,14 @@ TRIPLET = re.compile(r"\w+, (?!(?:soalnya|jadi|tapi|terus|karena|makanya|kalau|k
 PRESENTASI = re.compile("[✨🚀💡✅📌👉🎯🔥⚡🔑]")
 
 
+def buang_tanda_vo(s):
+    """Naskah TTS: {kata|cara baca} jadi kata, tag nada seperti [serious] dibuang."""
+    return re.sub(r"\[[a-z][a-z ,'-]{1,40}\][ \t]*", "", re.sub(r"\{([^{}|]+)\|[^{}]*\}", r"\1", s))
+
+
 def periksa(teks, mode="obrolan"):
     """Kembalikan (daftar temuan, ringkasan). Temuan: (kode, tingkat, pesan, kutipan)."""
-    t = teks.strip(); w = [x.lower() for x in kata(t)]; n = len(w); K = kalimat(t); T = []
+    t = (buang_tanda_vo(teks) if mode == "vo" else teks).strip(); w = [x.lower() for x in kata(t)]; n = len(w); K = kalimat(t); T = []
     ada = lambda r: bool(re.search(r, t, I))
     potong = lambda m: re.sub(r"\s+", " ", t[max(0, m.start() - 15):m.end() + 25]).strip()
 
@@ -80,7 +85,7 @@ def periksa(teks, mode="obrolan"):
         if mode != "vo" and len(A) >= 2: tambah("angka", "LUNAK", f"{len(A)} angka ditulis huruf ({', '.join(A[:4])}); orang menulis digit, atau tidak menyebut angkanya")
         m = re.search(r"(?:^|[.!?\n,]\s*)ternyata\b", t, I)
         if m: tambah("ternyata", "LUNAK", "plot twist 'ternyata'; perlu atau cuma hiasan?", m)
-        if ada(r"\bdulu\b") and ada(r"(?:^|[.!?\n]\s*)sekarang\b"): tambah("dulu-sekarang", "LUNAK", "kontras 'Dulu ... Sekarang ...'")
+        if ada(r"(?:^|[.!?\n]\s*)dulu\b") and ada(r"(?:^|[.!?\n]\s*)sekarang\b"): tambah("dulu-sekarang", "LUNAK", "kontras 'Dulu ... Sekarang ...'")
         if len(K) >= 3 and MORAL.search(K[-1]): tambah("moral", "LUNAK", "ditutup pesan moral atau kalimat mutiara: " + K[-1][:80])
         if n >= 25 and re.search(r"\b(?:kalian|kamu)\b[^.!?]*\?\W*$", K[-1], I): tambah("tanya-penutup", "LUNAK", "ditutup pertanyaan ke penonton; pakai hanya kalau memang mau jawabannya")
         if n >= 40 and not RAGU.search(t) and not PARTIKEL.search(t): tambah("terlalu-yakin", "LUNAK", "tidak ada partikel maupun kata ragu; terdengar seperti brosur")
