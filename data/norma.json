@@ -1,0 +1,1382 @@
+{
+ "n": {
+  "Reddit <=2022": 40000,
+  "Reddit pakai aku": 1590,
+  "AI 2026": 122,
+  "ChatGPT 2023-24": 3613
+ },
+ "persen_teks": {
+  "memuat angka yang ditulis huruf (dua, tiga puluh)": {
+   "Reddit <=2022": 2.7,
+   "Reddit pakai aku": 3.1,
+   "AI 2026": 64.8,
+   "ChatGPT 2023-24": 7.3
+  },
+  "memuat 'ternyata'": {
+   "Reddit <=2022": 2.8,
+   "Reddit pakai aku": 4.5,
+   "AI 2026": 21.3,
+   "ChatGPT 2023-24": 0.1
+  },
+  "memuat 'sempat'": {
+   "Reddit <=2022": 0.6,
+   "Reddit pakai aku": 0.9,
+   "AI 2026": 10.7,
+   "ChatGPT 2023-24": 0.1
+  },
+  "kalimat dibuka 'Sekarang'": {
+   "Reddit <=2022": 1.4,
+   "Reddit pakai aku": 2.2,
+   "AI 2026": 14.8,
+   "ChatGPT 2023-24": 0.4
+  },
+  "memuat 'malah' atau 'justru'": {
+   "Reddit <=2022": 6.8,
+   "Reddit pakai aku": 6.9,
+   "AI 2026": 19.7,
+   "ChatGPT 2023-24": 0.4
+  },
+  "memuat 'bukan cuma/soal X, tapi Y'": {
+   "Reddit <=2022": 2.3,
+   "Reddit pakai aku": 2.6,
+   "AI 2026": 7.4,
+   "ChatGPT 2023-24": 2.8
+  },
+  "daftar tiga butir (a, b, dan c)": {
+   "Reddit <=2022": 11.6,
+   "Reddit pakai aku": 12.3,
+   "AI 2026": 29.5,
+   "ChatGPT 2023-24": 39.9
+  },
+  "ditutup pertanyaan": {
+   "Reddit <=2022": 5.2,
+   "Reddit pakai aku": 4.5,
+   "AI 2026": 13.9,
+   "ChatGPT 2023-24": 1.9
+  },
+  "memuat catatan dalam kurung": {
+   "Reddit <=2022": 25.9,
+   "Reddit pakai aku": 27.1,
+   "AI 2026": 0.0,
+   "ChatGPT 2023-24": 39.8
+  },
+  "berakhir tanpa tanda baca": {
+   "Reddit <=2022": 21.4,
+   "Reddit pakai aku": 22.0,
+   "AI 2026": 0.0,
+   "ChatGPT 2023-24": 4.9
+  },
+  "diawali huruf kapital": {
+   "Reddit <=2022": 78.6,
+   "Reddit pakai aku": 78.1,
+   "AI 2026": 100.0,
+   "ChatGPT 2023-24": 59.1
+  },
+  "memuat partikel (sih, kan, ya, kok, ...)": {
+   "Reddit <=2022": 48.8,
+   "Reddit pakai aku": 52.8,
+   "AI 2026": 38.5,
+   "ChatGPT 2023-24": 4.4
+  },
+  "memuat kata ragu atau 'menurutku'": {
+   "Reddit <=2022": 19.8,
+   "Reddit pakai aku": 22.3,
+   "AI 2026": 23.8,
+   "ChatGPT 2023-24": 9.3
+  },
+  "memuat singkatan (yg, jd, tp, ...)": {
+   "Reddit <=2022": 41.8,
+   "Reddit pakai aku": 40.9,
+   "AI 2026": 0.0,
+   "ChatGPT 2023-24": 0.2
+  },
+  "memuat 'merupakan', 'tersebut', atau 'memiliki'": {
+   "Reddit <=2022": 2.2,
+   "Reddit pakai aku": 1.6,
+   "AI 2026": 0.0,
+   "ChatGPT 2023-24": 52.3
+  }
+ },
+ "ritme": {
+  "Reddit <=2022": {
+   "median kata per kalimat": 12.0,
+   "kalimat lebih dari 25 kata (%)": 11.8,
+   "variasi panjang kalimat (SD/rerata)": 0.46,
+   "partikel per 100 kata": 1.76
+  },
+  "Reddit pakai aku": {
+   "median kata per kalimat": 12.0,
+   "kalimat lebih dari 25 kata (%)": 9.9,
+   "variasi panjang kalimat (SD/rerata)": 0.47,
+   "partikel per 100 kata": 1.81
+  },
+  "AI 2026": {
+   "median kata per kalimat": 11,
+   "kalimat lebih dari 25 kata (%)": 1.8,
+   "variasi panjang kalimat (SD/rerata)": 0.35,
+   "partikel per 100 kata": 0.77
+  },
+  "ChatGPT 2023-24": {
+   "median kata per kalimat": 12,
+   "kalimat lebih dari 25 kata (%)": 12.0,
+   "variasi panjang kalimat (SD/rerata)": 0.74,
+   "partikel per 100 kata": 0.13
+  }
+ },
+ "tiktok": {
+  "2019-2022": {
+   "n": 506,
+   "tanda pisah panjang": 0.0,
+   "bukan cuma/hanya/sekadar": 0.2,
+   "emoji presentasi": 5.1
+  },
+  "2023": {
+   "n": 1266,
+   "tanda pisah panjang": 0.1,
+   "bukan cuma/hanya/sekadar": 0.5,
+   "emoji presentasi": 7.7
+  },
+  "2024": {
+   "n": 1555,
+   "tanda pisah panjang": 0.4,
+   "bukan cuma/hanya/sekadar": 0.8,
+   "emoji presentasi": 10.5
+  },
+  "2025": {
+   "n": 3556,
+   "tanda pisah panjang": 4.3,
+   "bukan cuma/hanya/sekadar": 2.9,
+   "emoji presentasi": 16.1
+  },
+  "2026": {
+   "n": 10097,
+   "tanda pisah panjang": 3.8,
+   "bukan cuma/hanya/sekadar": 5.0,
+   "emoji presentasi": 21.5
+  }
+ },
+ "stif_teratas": [
+  [
+   "admin",
+   "min",
+   219
+  ],
+  [
+   "yang",
+   "yg",
+   176
+  ],
+  [
+   "tidak",
+   "ga",
+   156
+  ],
+  [
+   "sudah",
+   "udah",
+   135
+  ],
+  [
+   "tidak",
+   "gak",
+   111
+  ],
+  [
+   "saja",
+   "aja",
+   73
+  ],
+  [
+   "kalau",
+   "kalo",
+   57
+  ],
+  [
+   "mengapa",
+   "kok",
+   56
+  ],
+  [
+   "saya",
+   "sy",
+   52
+  ],
+  [
+   "nomor",
+   "no",
+   44
+  ],
+  [
+   "kenapa",
+   "kok",
+   40
+  ],
+  [
+   "belum",
+   "blm",
+   37
+  ],
+  [
+   "sudah",
+   "udh",
+   35
+  ],
+  [
+   "bagaimana",
+   "gimana",
+   34
+  ],
+  [
+   "pakai",
+   "pake",
+   34
+  ],
+  [
+   "mengapa",
+   "kenapa",
+   33
+  ],
+  [
+   "dari",
+   "dr",
+   33
+  ],
+  [
+   "dapat",
+   "dapet",
+   33
+  ],
+  [
+   "sampai",
+   "sampe",
+   31
+  ],
+  [
+   "tapi",
+   "tp",
+   30
+  ],
+  [
+   "untuk",
+   "buat",
+   30
+  ],
+  [
+   "tanggal",
+   "tgl",
+   29
+  ],
+  [
+   "periksa",
+   "cek",
+   27
+  ],
+  [
+   "saat",
+   "pas",
+   26
+  ],
+  [
+   "saya",
+   "gw",
+   23
+  ],
+  [
+   "tetapi",
+   "tapi",
+   22
+  ],
+  [
+   "tidak",
+   "nggak",
+   22
+  ],
+  [
+   "saya",
+   "gue",
+   22
+  ],
+  [
+   "tidak",
+   "gk",
+   21
+  ],
+  [
+   "lambat",
+   "lemot",
+   20
+  ],
+  [
+   "sedang",
+   "lagi",
+   19
+  ],
+  [
+   "sekali",
+   "banget",
+   19
+  ],
+  [
+   "tidak",
+   "ngga",
+   18
+  ],
+  [
+   "ingin",
+   "mau",
+   18
+  ],
+  [
+   "sudah",
+   "sdh",
+   18
+  ],
+  [
+   "cepat",
+   "cepet",
+   18
+  ],
+  [
+   "hanya",
+   "cuma",
+   17
+  ],
+  [
+   "nomor",
+   "nomer",
+   16
+  ],
+  [
+   "ini",
+   "nih",
+   16
+  ],
+  [
+   "dipakai",
+   "dipake",
+   16
+  ],
+  [
+   "bagaimana",
+   "gmn",
+   16
+  ],
+  [
+   "dengan",
+   "sama",
+   15
+  ],
+  [
+   "pengemudi",
+   "driver",
+   15
+  ],
+  [
+   "tahu",
+   "tau",
+   15
+  ],
+  [
+   "untuk",
+   "utk",
+   14
+  ],
+  [
+   "respons",
+   "respon",
+   14
+  ],
+  [
+   "tetap",
+   "tetep",
+   14
+  ],
+  [
+   "kemarin",
+   "kemaren",
+   14
+  ],
+  [
+   "sekarang",
+   "skrg",
+   14
+  ],
+  [
+   "membeli",
+   "beli",
+   14
+  ],
+  [
+   "semakin",
+   "makin",
+   14
+  ],
+  [
+   "lagi",
+   "lg",
+   13
+  ],
+  [
+   "memang",
+   "emang",
+   13
+  ],
+  [
+   "tetapi",
+   "tp",
+   13
+  ],
+  [
+   "tidak",
+   "tdk",
+   13
+  ],
+  [
+   "sekali",
+   "bgt",
+   13
+  ],
+  [
+   "dapat",
+   "dpt",
+   13
+  ],
+  [
+   "ini",
+   "gini",
+   13
+  ],
+  [
+   "juga",
+   "jg",
+   13
+  ],
+  [
+   "saya",
+   "gua",
+   13
+  ],
+  [
+   "menunggu",
+   "nunggu",
+   12
+  ],
+  [
+   "kenapa",
+   "knp",
+   12
+  ],
+  [
+   "seperti",
+   "kaya",
+   11
+  ],
+  [
+   "halo",
+   "haloo",
+   11
+  ],
+  [
+   "dapat",
+   "bisa",
+   11
+  ],
+  [
+   "padahal",
+   "pdhl",
+   11
+  ],
+  [
+   "belum",
+   "belom",
+   11
+  ],
+  [
+   "melalui",
+   "via",
+   10
+  ],
+  [
+   "kalau",
+   "klo",
+   10
+  ],
+  [
+   "hilang",
+   "ilang",
+   10
+  ],
+  [
+   "lihat",
+   "liat",
+   10
+  ],
+  [
+   "karena",
+   "krn",
+   10
+  ],
+  [
+   "pesan",
+   "pesen",
+   10
+  ],
+  [
+   "bertanya",
+   "tanya",
+   10
+  ],
+  [
+   "malam",
+   "malem",
+   10
+  ],
+  [
+   "saya",
+   "aku",
+   10
+  ],
+  [
+   "tidak",
+   "g",
+   9
+  ],
+  [
+   "sudah",
+   "dah",
+   9
+  ],
+  [
+   "aku",
+   "ku",
+   9
+  ],
+  [
+   "admin",
+   "mimin",
+   9
+  ],
+  [
+   "ini",
+   "ni",
+   9
+  ],
+  [
+   "halo",
+   "hallo",
+   9
+  ],
+  [
+   "dua",
+   "xxxnumberxxx",
+   9
+  ],
+  [
+   "seperti",
+   "kayak",
+   9
+  ],
+  [
+   "hanya",
+   "cuman",
+   9
+  ],
+  [
+   "bisa",
+   "bs",
+   9
+  ],
+  [
+   "paket",
+   "paketan",
+   8
+  ],
+  [
+   "karena",
+   "karna",
+   8
+  ],
+  [
+   "sampai",
+   "nyampe",
+   8
+  ],
+  [
+   "balas",
+   "bales",
+   8
+  ],
+  [
+   "jadi",
+   "jd",
+   8
+  ],
+  [
+   "aplikasi",
+   "app",
+   8
+  ],
+  [
+   "tadi",
+   "td",
+   8
+  ],
+  [
+   "tersebut",
+   "tsb",
+   8
+  ],
+  [
+   "error",
+   "eror",
+   7
+  ],
+  [
+   "orang",
+   "org",
+   7
+  ],
+  [
+   "menjadi",
+   "jadi",
+   7
+  ],
+  [
+   "begitu",
+   "gitu",
+   7
+  ],
+  [
+   "tidak",
+   "engga",
+   7
+  ],
+  [
+   "membuat",
+   "bikin",
+   7
+  ],
+  [
+   "dengan",
+   "dgn",
+   7
+  ],
+  [
+   "itu",
+   "tuh",
+   7
+  ],
+  [
+   "tanya",
+   "nanya",
+   7
+  ],
+  [
+   "menggunakan",
+   "pake",
+   7
+  ],
+  [
+   "setiap",
+   "tiap",
+   7
+  ],
+  [
+   "seperti",
+   "kek",
+   7
+  ],
+  [
+   "saja",
+   "doang",
+   7
+  ],
+  [
+   "agar",
+   "biar",
+   7
+  ],
+  [
+   "berapa",
+   "brp",
+   7
+  ],
+  [
+   "diperiksa",
+   "dicek",
+   7
+  ],
+  [
+   "teman",
+   "temen",
+   6
+  ],
+  [
+   "ada",
+   "ad",
+   6
+  ],
+  [
+   "apakah",
+   "apa",
+   6
+  ],
+  [
+   "tidak",
+   "gabisa",
+   6
+  ],
+  [
+   "mengapa",
+   "knp",
+   6
+  ],
+  [
+   "hai",
+   "hi",
+   6
+  ],
+  [
+   "masih",
+   "msh",
+   6
+  ],
+  [
+   "dibalas",
+   "dibales",
+   6
+  ],
+  [
+   "tetap",
+   "ttp",
+   6
+  ],
+  [
+   "sejak",
+   "dari",
+   6
+  ],
+  [
+   "terpotong",
+   "kepotong",
+   6
+  ],
+  [
+   "uang",
+   "duit",
+   6
+  ],
+  [
+   "tidak",
+   "tak",
+   6
+  ],
+  [
+   "oleh",
+   "sama",
+   6
+  ],
+  [
+   "kemarin",
+   "kmrn",
+   5
+  ],
+  [
+   "dibalas",
+   "di",
+   5
+  ],
+  [
+   "menggunakan",
+   "pakai",
+   5
+  ],
+  [
+   "telepon",
+   "telfon",
+   5
+  ],
+  [
+   "harus",
+   "hrs",
+   5
+  ],
+  [
+   "sedang",
+   "lg",
+   5
+  ],
+  [
+   "sampai",
+   "smp",
+   5
+  ],
+  [
+   "mengapa",
+   "ko",
+   5
+  ],
+  [
+   "dahulu",
+   "dulu",
+   5
+  ],
+  [
+   "akan",
+   "bakal",
+   5
+  ],
+  [
+   "terima",
+   "makasih",
+   5
+  ],
+  [
+   "lewat",
+   "via",
+   5
+  ],
+  [
+   "kembali",
+   "balik",
+   5
+  ],
+  [
+   "pesan",
+   "order",
+   5
+  ],
+  [
+   "ketika",
+   "pas",
+   5
+  ],
+  [
+   "kali",
+   "x",
+   5
+  ],
+  [
+   "informasi",
+   "info",
+   5
+  ],
+  [
+   "pesan",
+   "dm",
+   5
+  ],
+  [
+   "ribu",
+   "rb",
+   5
+  ],
+  [
+   "terpakai",
+   "kesedot",
+   5
+  ],
+  [
+   "dalam",
+   "dlm",
+   5
+  ],
+  [
+   "notifikasi",
+   "notif",
+   5
+  ],
+  [
+   "mendapatkan",
+   "dapet",
+   5
+  ],
+  [
+   "terkena",
+   "kena",
+   5
+  ],
+  [
+   "benar",
+   "bener",
+   5
+  ],
+  [
+   "mbak",
+   "mba",
+   5
+  ],
+  [
+   "pengemudinya",
+   "drivernya",
+   5
+  ],
+  [
+   "rekening",
+   "rek",
+   5
+  ],
+  [
+   "oke",
+   "ok",
+   5
+  ]
+ ],
+ "varian_reddit": {
+  "tidak": [
+   [
+    "ga",
+    23002,
+    45
+   ],
+   [
+    "gak",
+    13992,
+    27
+   ],
+   [
+    "tidak",
+    4807,
+    9
+   ],
+   [
+    "nggak",
+    4248,
+    8
+   ],
+   [
+    "ngga",
+    1978,
+    4
+   ],
+   [
+    "gk",
+    1848,
+    4
+   ],
+   [
+    "enggak",
+    754,
+    1
+   ],
+   [
+    "kagak",
+    350,
+    1
+   ]
+  ],
+  "sudah": [
+   [
+    "udah",
+    13032,
+    67
+   ],
+   [
+    "sudah",
+    3232,
+    17
+   ],
+   [
+    "udh",
+    1800,
+    9
+   ],
+   [
+    "dah",
+    1347,
+    7
+   ],
+   [
+    "sdh",
+    96,
+    0
+   ]
+  ],
+  "kalau": [
+   [
+    "kalo",
+    18075,
+    50
+   ],
+   [
+    "kalau",
+    13901,
+    39
+   ],
+   [
+    "klo",
+    3045,
+    8
+   ],
+   [
+    "kl",
+    994,
+    3
+   ]
+  ],
+  "saja": [
+   [
+    "aja",
+    16985,
+    93
+   ],
+   [
+    "saja",
+    1328,
+    7
+   ]
+  ],
+  "seperti": [
+   [
+    "kayak",
+    4550,
+    45
+   ],
+   [
+    "kaya",
+    2558,
+    25
+   ],
+   [
+    "seperti",
+    2156,
+    21
+   ],
+   [
+    "kyk",
+    910,
+    9
+   ]
+  ],
+  "memang": [
+   [
+    "emang",
+    4415,
+    59
+   ],
+   [
+    "memang",
+    2339,
+    31
+   ],
+   [
+    "emg",
+    674,
+    9
+   ]
+  ],
+  "untuk": [
+   [
+    "buat",
+    12822,
+    55
+   ],
+   [
+    "untuk",
+    9360,
+    40
+   ],
+   [
+    "utk",
+    1284,
+    5
+   ]
+  ],
+  "pakai": [
+   [
+    "pake",
+    7667,
+    77
+   ],
+   [
+    "pakai",
+    2290,
+    23
+   ]
+  ],
+  "bagaimana": [
+   [
+    "gimana",
+    2405,
+    76
+   ],
+   [
+    "gmn",
+    408,
+    13
+   ],
+   [
+    "bagaimana",
+    364,
+    11
+   ]
+  ],
+  "sekali/sangat": [
+   [
+    "banget",
+    6608,
+    62
+   ],
+   [
+    "sekali",
+    1680,
+    16
+   ],
+   [
+    "bgt",
+    1282,
+    12
+   ],
+   [
+    "sangat",
+    1118,
+    10
+   ]
+  ],
+  "tetapi": [
+   [
+    "tapi",
+    18660,
+    84
+   ],
+   [
+    "tp",
+    2984,
+    13
+   ],
+   [
+    "namun",
+    278,
+    1
+   ],
+   [
+    "tetapi",
+    224,
+    1
+   ]
+  ],
+  "hanya": [
+   [
+    "cuma",
+    7561,
+    63
+   ],
+   [
+    "cuman",
+    2625,
+    22
+   ],
+   [
+    "hanya",
+    1353,
+    11
+   ],
+   [
+    "cm",
+    513,
+    4
+   ]
+  ],
+  "karena": [
+   [
+    "karena",
+    12714,
+    75
+   ],
+   [
+    "soalnya",
+    2221,
+    13
+   ],
+   [
+    "krn",
+    1368,
+    8
+   ],
+   [
+    "karna",
+    543,
+    3
+   ]
+  ],
+  "tahu": [
+   [
+    "tau",
+    4816,
+    81
+   ],
+   [
+    "tahu",
+    1105,
+    19
+   ]
+  ],
+  "membuat": [
+   [
+    "buat",
+    12822,
+    73
+   ],
+   [
+    "bikin",
+    4361,
+    25
+   ],
+   [
+    "membuat",
+    467,
+    3
+   ]
+  ],
+  "dengan": [
+   [
+    "sama",
+    15411,
+    63
+   ],
+   [
+    "dengan",
+    8048,
+    33
+   ],
+   [
+    "dgn",
+    863,
+    4
+   ]
+  ],
+  "begitu": [
+   [
+    "gitu",
+    5724,
+    75
+   ],
+   [
+    "begitu",
+    1298,
+    17
+   ],
+   [
+    "gt",
+    628,
+    8
+   ]
+  ],
+  "teman": [
+   [
+    "temen",
+    3280,
+    84
+   ],
+   [
+    "teman",
+    566,
+    14
+   ],
+   [
+    "tmn",
+    70,
+    2
+   ]
+  ],
+  "uang": [
+   [
+    "duit",
+    1811,
+    62
+   ],
+   [
+    "uang",
+    1116,
+    38
+   ]
+  ],
+  "besar": [
+   [
+    "besar",
+    1754,
+    58
+   ],
+   [
+    "gede",
+    1287,
+    42
+   ]
+  ],
+  "akan": [
+   [
+    "bakal",
+    3911,
+    58
+   ],
+   [
+    "akan",
+    2838,
+    42
+   ]
+  ],
+  "sebenarnya": [
+   [
+    "sebenernya",
+    1177,
+    61
+   ],
+   [
+    "sebenarnya",
+    745,
+    39
+   ]
+  ],
+  "benar": [
+   [
+    "bener",
+    2501,
+    80
+   ],
+   [
+    "benar",
+    613,
+    20
+   ]
+  ],
+  "mendapat": [
+   [
+    "dapet",
+    2535,
+    64
+   ],
+   [
+    "dapat",
+    1285,
+    33
+   ],
+   [
+    "mendapatkan",
+    123,
+    3
+   ]
+  ]
+ },
+ "uji_pemeriksa": {
+  "Reddit (disisihkan)": {
+   "n": 20000,
+   "ditandai (%)": 12.3
+  },
+  "Reddit pakai aku (disisihkan)": {
+   "n": 784,
+   "ditandai (%)": 14.8
+  },
+  "AI 2026: sonnet": {
+   "n": 36,
+   "ditandai (%)": 72.2
+  },
+  "AI 2026: opus": {
+   "n": 47,
+   "ditandai (%)": 46.8
+  },
+  "AI 2026: neon": {
+   "n": 48,
+   "ditandai (%)": 52.1
+  }
+ }
+}

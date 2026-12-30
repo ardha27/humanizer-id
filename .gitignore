@@ -1,0 +1,5 @@
+references/suara-pribadi.md
+__pycache__/
+_tmp/
+*.parquet
+*.jsonl

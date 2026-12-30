@@ -1,105 +1,41 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/🇮🇩-Bahasa%20Indonesia-111?style=flat-square" alt="Bahasa Indonesia" />
-</p>
+# humanizer-id
 
-<h1 align="center">humanizer-id</h1>
+Skill untuk menyunting teks bahasa Indonesia supaya terbaca seperti ditulis orang: caption, balasan, post, naskah suara, DM. Untuk Claude Code dan agen lain yang membaca `SKILL.md`.
 
-<p align="center">
-  <b>Bikin teks Indonesia terdengar manusia, bukan AI.</b><br />
-  Hapus AI-slop + kontrol over-gaul / cringe. Berbasis data nyata dari HuggingFace, bukan asumsi.
-</p>
+Versi 2 disusun ulang dari data. Temuan utamanya: tulisan AI 2026 sudah memakai "aku", "nggak", dan "sih", jadi menambah kata gaul tidak menolong. Yang membocorkannya adalah kerangka: adegan mini yang terlalu pas, angka hiasan, "ternyata", daftar tiga butir, panjang kalimat yang seragam, dan penutup manis.
 
-<p align="center">
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" /></a>
-  <a href="#fitur"><img alt="Features" src="https://img.shields.io/badge/fitur-3%20aturan-22a34a?style=flat-square" /></a>
-  <a href="#quick-start"><img alt="Quickstart" src="https://img.shields.io/badge/quickstart-3%20langkah-22a34a?style=flat-square" /></a>
-</p>
+| Ciri (persen teks) | AI 2026 | Reddit Indonesia sebelum ChatGPT |
+|---|---|---|
+| Angka ditulis huruf | 65 | 3 |
+| Daftar tiga butir | 30 | 12 |
+| "ternyata" | 21 | 3 |
 
----
+Tabel lengkap di [references/norma.md](references/norma.md), sumber dan batasannya di [data/README.md](data/README.md).
 
-## Apa ini?
+## Pasang
 
-`humanizer-id` adalah **Hermes Agent skill** (bisa juga dipakai sebagai panduan manual) untuk
-membersihkan teks Bahasa Indonesia dari:
-
-1. **AI-slop** — em-dash berlebih, buzzword Inggris ("seamless", "groundbreaking",
-   "game-changer"), kalimat "di era digital yang serba cepat ini...", triplet rule-of-three klise.
-2. **Over-gaul / cringe** — slang kebanyakan sampai nggak dimengerti, `bro` di tiap kalimat,
-   campur `gue/lo` dan `aku/kamu`, emoji di naskah TTS, Gen-Alpha absurd di konten dewasa.
-3. **Kaku / robot** — kalimat seragam, nggak ada first-person, angka nggak dibaca TTS.
-
-Tujuannya: teks yang terasa **orang Indonesia asli lagi ngomong**, bukan akun brand pura-pura
-anak muda atau mesin.
-
-## Kenapa beda?
-
-Skill ini **berbasis data**, bukan tebakan. Dataset lokal di `references/`:
-
-| File | Isi | Sumber |
-|------|-----|--------|
-| `slang_lexicon.jsonl` | 520 entri slang + level formalitas | `LorthGyu/indonesian-slang-lexicon` (HF) |
-| `gaul_conversations.json` | 20 dialog gaul beneran (alpaca) | `MMumtazSakho/bahasa-gaul-indo` (HF) |
-| `gaul_to_baku.md` | tabel normalisasi slang → baku | hasil ekstraksi lexicon |
-| `cringe_patterns.md` | 10 red-flag over-gaul / AI-slop | wordy.info + analisis frekuensi |
-
-Frekuensi kata ganti di dataset gaul beneran: `lo`=91, `gue/gw`=39, `kamu`=20, `aku`=4.
-Itu yang jadi dasar aturan register, bukan asumsi.
-
-## Fitur
-
-- Hapus AI-tells (em-dash, buzzword, klise) — aturan A.
-- Kontrol densitas slang ≤1-2 per paragraf (aksen, bukan pengganti total) — aturan B/C.
-- Satu register kata ganti konsisten (`aku/kamu/kalian` default) — aturan D.
-- Angka ditulis cara dibaca TTS ("dua puluh lima juta", bukan "25jt") — aturan E.
-- `scripts/fetch_db.sh` — refresh dataset dari HF saat perlu.
-
-## Quick start
-
-### Pakai sebagai Hermes skill
-```bash
-# clone / symlink ke folder skills kamu
-ln -s $(pwd) ~/.hermes/skills/creative/humanizer-id
-# load saat butuh:
-#   skill_view(name='humanizer-id')
+```
+git clone https://github.com/ardha27/humanizer-id ~/.claude/skills/humanizer-id
 ```
 
-### Refresh dataset (opsional)
-```bash
-bash scripts/fetch_db.sh
+Lalu minta "humanize teks ini" atau panggil `/humanizer-id`.
+
+## Pemeriksa
+
+```
+python scripts/cek_teks.py draf.txt [--vo | --resmi] [--json]
 ```
 
-### Manual (tanpa agent)
-Buka `SKILL.md` → ikuti langkah Proses Humanize (A–E), pakai `references/` sebagai rujukan.
+Hanya pustaka standar Python. Pada teks yang disisihkan, ia menandai 47-72% tulisan AI (131 teks, tiga model) dan 12-15% komentar Reddit. Jadi gunanya menunjukkan bagian yang perlu dilihat lagi, bukan memvonis siapa penulisnya.
 
-## Contoh
+## Suara sendiri
 
-**FROM (AI + over-gaul):**
-> Di era digital yang serba cepat ini, ElevenLabs — sebuah platform AI voice yang seamless —
-> bikin lo bisa slay dapet cuan pasif. Bro, anjay, ini literally game-changer!
+Buat `references/suara-pribadi.md` berisi kebiasaan menulismu. Berkas itu diabaikan git dan menang atas semua aturan lain.
 
-**TO (human):**
-> ElevenLabs itu platform AI voice. Kamu ketik teks, AI bacain pakai suara pilihan kamu.
-> Daftarin suara kamu sekali, terus dapet duit pasif tiap ada yang pakai.
+## Yang berubah dari versi 1
 
-## Struktur
-```
-humanizer-id/
-├── SKILL.md                 # aturan + proses humanize
-├── LICENSE                 # MIT
-├── references/
-│   ├── slang_lexicon.jsonl # 520 entri slang asli (HF)
-│   ├── gaul_conversations.json
-│   ├── gaul_to_baku.md     # normalisasi slang→baku
-│   └── cringe_patterns.md  # 10 red-flag
-└── scripts/
-    └── fetch_db.sh         # refresh DB dari HF
-```
+Leksikon slang dan 20 dialog dihapus. Dialognya ternyata jawaban chatbot, bukan percakapan orang, dan leksikonnya memuat arti yang salah. `master_style.md` dipertahankan.
 
-## Catatan
+## Kredit
 
-Slang Indonesia berubah cepat (tren FYP). Jalankan `fetch_db.sh` tiap beberapa bulan,
-atau kalau butuh slang terbaru. Data lokal selalu dipakai dulu; fetch hanya untuk update.
-
-## License
-
-MIT — bebas dipakai, dimodif, dikomersialkan. Lihat `LICENSE`.
+Struktur dan beberapa pola terinspirasi [humanizer](https://github.com/blader/humanizer), [humanizer-indonesia](https://github.com/adhiprib/humanizer-indonesia) (Pribadi Mumpuni Adhi), dan [warganetizer](https://github.com/dipqi/warganetizer), semuanya MIT.
